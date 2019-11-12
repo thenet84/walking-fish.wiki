@@ -1,1 +1,0 @@
-Simple rules to remind us what we value most as a team while we create awesome apps :)
