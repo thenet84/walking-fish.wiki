@@ -3,13 +3,13 @@ Attendees: Denet, Paris, Shen
 
 ## Discussion points:
 
-### Actions
+### Actions:
 * Create Slack workspace
 * Draw out user journey overview
 * Add celebration card to board
 * Denet to send PR template
 
-### Stakeholders
+### Stakeholders:
 * Our stakeholders (dancers) are too busy to input into the beginning of the project
 * User homepage can be worked on immediately
 * For now, Denet will act as our stakeholder. One of the first tasks will be to get detailed step-by-step user flow from Denet (as dancer) for the admin page
