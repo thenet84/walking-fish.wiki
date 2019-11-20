@@ -16,7 +16,7 @@ Attendees: Denet, Paris, Shen
 
 ### Reviewing code:
 * Once card is complete, post PR on slack
-* Use eyes emoji to notify others you are reviewing PR
+* Use eyes emoji 👀 to notify others you are reviewing PR
 * Only one person needed to review PR
 
 ### Rough user flow:
